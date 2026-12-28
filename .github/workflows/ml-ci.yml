@@ -1,11 +1,11 @@
-name:ML CI pipeline
+name: ML CI pipeline
 on:
   push:
     branches: [ main ]
   pull_request:
     branches: [ main ]
 
-job:
+jobs:
   test-and-train:
     runs-on: ubuntu-latest
     steps:
